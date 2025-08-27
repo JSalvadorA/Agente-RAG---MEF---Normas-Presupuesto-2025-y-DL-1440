@@ -1,0 +1,63 @@
+# Entorno virtual Python
+.venv/
+venv/
+env/
+.env
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Datos y cache generados (se regeneran automáticamente)
+data/
+cache/
+*.log
+
+# Archivos temporales
+*.tmp
+*.temp
+*~
+.DS_Store
+
+# IDE y editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Outputs de testing y debugging
+Diagnostic/
+*.debug
+test_outputs/
+
+# Documentación en formato binario
+*.docx
+*.pdf
+
+# Archivos de backup
+backup/
+*_backup/
+*.backup
+*.bak
+
+# Checkpoints y modelos pre-entrenados (muy grandes)
+models/models--*/
+*.safetensors
+checkpoints/
+
+# Archivos de sesiones y respuestas en cache
+data/sessions/
+data/response_cache/
+data/faiss_index/
+
+# Sistema operativo
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Mantener archivos esenciales
+!requirements.txt
+!README.md
+!*.py
+!*.jsonl
